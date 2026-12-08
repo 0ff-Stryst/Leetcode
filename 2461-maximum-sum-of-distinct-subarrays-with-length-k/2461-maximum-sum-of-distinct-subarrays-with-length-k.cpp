@@ -1,28 +1,25 @@
 class Solution {
 public:
     long long maximumSubarraySum(vector<int>& nums, int k) {
+        unordered_map<int, int> m;
         long long maxsum = 0;
         long long cursum = 0;
-        unordered_map<int,int> m;
-        for ( int i = 0 ; i < k ; i++){
-            cursum = cursum + nums[i];
-            m[nums[i]]++;
-        }
-        if(m.size() == k){
-            maxsum = max(maxsum , cursum);
-        }  
-        for(int i = k ; i<nums.size() ; i++){
-            cursum = cursum + nums[i];
-            m[nums[i]]++;
-            cursum = cursum - nums[i-k];
-            m[nums[i-k]]--;
+        int i = 0;
+        int j = 0;
+        while (j < nums.size()) {
+            while (j - i + 1 > k || m[nums[j]] > 0) {
+                cursum -= nums[i];
+                m[nums[i]]--;
+                i++;
+            }
 
-            if(m[nums[i-k]] == 0){
-                m.erase(nums[i-k]);
+            cursum += nums[j];
+            m[nums[j]]++;
+
+            if (j - i + 1 == k) {
+                maxsum = max(maxsum, cursum);
             }
-            if(m.size() == k){
-                maxsum = max(maxsum , cursum);
-            }
+            j++;
         }
         return maxsum;
     }
