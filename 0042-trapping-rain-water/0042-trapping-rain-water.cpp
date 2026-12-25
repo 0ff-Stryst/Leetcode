@@ -1,30 +1,24 @@
 class Solution {
 public:
     int trap(vector<int>& height) {
-        vector<int> ans1;
-        vector<int> ans2;
-        int water = 0 ;
-        int leftMax = 0, rightMax = 0;
-        int left = 0 ;
-        int right = height.size() -1;
-        while (left < right) {
-            if (height[left] < height[right]) {
-                if (height[left] >= leftMax) {
-                    leftMax = height[left];
-                } else {
-                    water += leftMax - height[left];
-                }
-                left++;
-            } else {
-                if (height[right] >= rightMax) {
-                    rightMax = height[right];
-                } else {
-                    water += rightMax - height[right];
-                }
-                right--;
-            }
-        }
+        int n = height.size();
+        vector<int> left(n, 0);
+        vector<int> right(n, 0);
 
-        return water; 
+        left[0] = height[0];
+        right[n-1] = height[n-1];
+
+        //lefft 
+        for (int i = 1 ; i< n ; i++){
+            left[i] = max(height[i] , left[i-1]);
+        }
+        for ( int i = n-2 ; i>= 0 ; i--){
+            right[i] = max(height[i] , right[i+1]);
+        }
+        int ans = 0 ;
+        for ( int i = 0 ; i<n ; i++){
+            ans += min(left[i] , right[i] ) - height[i];
+        }
+        return ans;
     }
 };
