@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/0ff-Stryst/Leetcode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/0ff-Stryst/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/0ff-Stryst/Leetcode/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/0ff-Stryst/Leetcode/tree/master/0739-daily-temperatures) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/0ff-Stryst/Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/0ff-Stryst/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/0ff-Stryst/Leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/0ff-Stryst/Leetcode/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/0ff-Stryst/Leetcode/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/0ff-Stryst/Leetcode/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/0ff-Stryst/Leetcode/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/0ff-Stryst/Leetcode/tree/master/0901-online-stock-span) |
 ## Quicksort
 |  |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/0ff-Stryst/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/0ff-Stryst/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0496-next-greater-element-i](https://github.com/0ff-Stryst/Leetcode/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/0ff-Stryst/Leetcode/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/0ff-Stryst/Leetcode/tree/master/0901-online-stock-span) |
 ## Data Stream
 |  |
